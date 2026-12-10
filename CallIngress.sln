@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{350A464A-748B-4614-A128-7AFBBDE27962}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Du.Ais.CallIngress.LogicAppCode", "src\LogicAppCode\Du.Ais.CallIngress.LogicAppCode.csproj", "{57DF80B8-C4D3-416C-920A-B68A74BF667E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{490AFF7A-16C4-4120-A3C2-6342A7DAFB01}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Du.Ais.CallIngress.LogicAppCode.UnitTests", "tests\LogicAppCode.UnitTests\Du.Ais.CallIngress.LogicAppCode.UnitTests.csproj", "{C28EAB8B-9FC9-47D5-8DCF-9C2B7ACF6B8C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{57DF80B8-C4D3-416C-920A-B68A74BF667E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57DF80B8-C4D3-416C-920A-B68A74BF667E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57DF80B8-C4D3-416C-920A-B68A74BF667E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57DF80B8-C4D3-416C-920A-B68A74BF667E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C28EAB8B-9FC9-47D5-8DCF-9C2B7ACF6B8C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C28EAB8B-9FC9-47D5-8DCF-9C2B7ACF6B8C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C28EAB8B-9FC9-47D5-8DCF-9C2B7ACF6B8C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C28EAB8B-9FC9-47D5-8DCF-9C2B7ACF6B8C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{57DF80B8-C4D3-416C-920A-B68A74BF667E} = {350A464A-748B-4614-A128-7AFBBDE27962}
+		{C28EAB8B-9FC9-47D5-8DCF-9C2B7ACF6B8C} = {490AFF7A-16C4-4120-A3C2-6342A7DAFB01}
+	EndGlobalSection
+EndGlobal
